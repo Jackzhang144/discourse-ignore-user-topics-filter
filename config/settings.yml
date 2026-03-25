@@ -1,0 +1,4 @@
+plugins:
+  ignore_user_topics_filter_enabled:
+    default: true
+    client: true
