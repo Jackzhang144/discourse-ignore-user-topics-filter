@@ -1,0 +1,13 @@
+# IDE
+.idea/
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+
+# Temp files
+*.swp
+*.swo
+*~
